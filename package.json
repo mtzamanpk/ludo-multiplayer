@@ -1,0 +1,12 @@
+{
+  "name": "ludo-multiplayer",
+  "version": "1.0.0",
+  "description": "Online multiplayer Ludo board game",
+  "scripts": {
+    "dev": "partykit dev",
+    "deploy": "partykit deploy"
+  },
+  "devDependencies": {
+    "partykit": "^0.0.96"
+  }
+}
